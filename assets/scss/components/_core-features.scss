@@ -1,0 +1,107 @@
+/* 
+    core-features-start
+*/
+.nm-core-features {
+    &-area {
+        display: grid;
+        background-color: #F2F2F2;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        padding: 70px 0;
+
+        @media #{$md} {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 30px 10px;
+        }
+        @media #{$xs} {
+            display: grid;
+            grid-template-columns: 1fr ;
+            gap: 30px 10px;
+        }        
+        @media #{$sm} {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px 10px;
+        }
+
+
+        .bg-shape-1 {
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+        
+        .bg-shape-2 {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            z-index: -1;
+        }
+    }
+
+    &-single {
+        padding: 0px 55px;
+        position: relative;
+        @media #{$lg,$md,$xs} {
+            padding: 0px 25px;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            width: 2px;
+            height: 100%;
+            background: radial-gradient(50% 50% at 50% 50%, #0000002c 0%, rgba(5, 5, 5, 0) 100%);
+            right: 0;
+            top: 0;
+        }
+
+        .title {
+            font-size: 26px;
+            color: #000;
+            font-weight: 500;
+
+            @media #{$xxl,$xl,$lg,$md,$xs} {
+                font-size: 22px;
+            }
+        }
+        .icon {
+            margin-top: 45px;
+        }
+        .disc {
+            color: #000;
+            margin-top: 40px;
+        }
+
+        &:hover {
+            .icon {
+                animation: headShake 1s;
+            }
+        }
+    }
+    
+
+    &-shape-4 {
+        position: absolute;
+        right: -150px;
+        top: -200px;
+        width: 16%;
+
+        img {
+            animation: coreFeaturesShapeKf 25s linear infinite;
+        }
+    }
+}
+
+@keyframes coreFeaturesShapeKf {
+    0% {
+        transform: rotate(0deg);
+    }    
+    100% {
+        transform: rotate(360deg);
+    }
+}
+/* 
+    core-features-end
+*/

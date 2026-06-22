@@ -1,0 +1,91 @@
+/* 
+    header-footer-start
+*/
+.nm-header-footer {
+    &-area {
+        .bg-shape {
+            width: 51%;
+            position: absolute;
+            top: 0;
+            left: 0;
+            z-index: -1;
+        }
+    }
+    &-wrap {
+        display: grid;
+        gap: 72px;
+        grid-template-columns: 1.1fr 1fr;
+        align-items: center;
+
+        @media #{$md,$xs} {
+            grid-template-columns: 1fr;  
+        }
+    }
+
+    &-img {
+        &-1 {
+            display: inline-block;
+            filter: drop-shadow(-12px 14px 28px rgba(0, 0, 0, 0.32));
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        &-2 {
+            display: inline-block;
+            filter: drop-shadow(12px 14px 28px rgba(0, 0, 0, 0.32));
+            margin-top: -140px;
+            margin-left: 100px;
+            position: relative;
+            z-index: 2;
+            border-radius: 12px;
+            overflow: hidden;
+
+            @media #{$lg,$md,$xs} {
+                margin-left: 20px;
+            }
+        }
+
+        &-3 {
+            display: inline-block;
+            filter: drop-shadow(12px 14px 28px rgba(0, 0, 0, 0.32));
+            margin-left: 60px;
+            margin-top: -79px;
+            border-radius: 12px;
+            overflow: hidden;
+            z-index: 3;
+            position: relative;
+
+            @media #{$lg,$md,$xs} {
+                margin-left: 10px;
+            }
+        }
+
+
+        &-wow {
+            width: 53%;
+            position: absolute;
+            top: 2%;
+            right: -5%;
+            z-index: 2;
+
+            @media #{$md,$xs} {
+                right: 0%;
+            }
+        }
+    }
+
+    &-right {
+        .nm-sec-title {
+            margin-bottom: 17px;
+        }
+
+        .sec-disc {
+            margin-bottom: 35px;
+        }
+    }
+}
+
+
+/* 
+    header-footer-end
+*/

@@ -1,0 +1,174 @@
+/* 
+    elementor-start
+*/
+.nm-elementor {
+    &-area {
+        &::after {
+            content: "";
+            width: calc(100% - 44px);
+            height: 70%;
+            background: linear-gradient(0deg, rgba(0, 0, 0, 0), #f2f2f2);
+            position: absolute;
+            top: 0;
+            left: 22px;
+            z-index: -1;
+            border-radius: 16px 16px 0 0;
+
+
+            @media #{$xxxl,$xxl,$xl,$lg,$md,$xs} {
+                width: 100%;
+                left: 0px;
+            }
+        }
+    }
+
+
+    &-sec-title {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 37px;
+        align-items: center;
+        flex-direction: column;
+
+        .left {
+            max-width: 950px;
+        }
+
+        .right {
+            max-width: 880px;
+        }
+        .nm-sec-title {
+        }
+
+        .sec-disc {
+            margin-bottom: 37px;
+        }
+    }
+
+
+
+
+    &-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px 40px;
+        margin-bottom: 48px;
+        justify-content: center;
+
+        @media #{$xl,$lg,$md,$xs} {
+            grid-template-columns: 1fr ;
+        }
+    
+        li {
+            display: flex;
+            align-items: baseline;
+            gap: 15px;
+            color: #000;
+            font-weight: 500;
+        }
+    }
+    
+    
+    
+    &-wrap {
+        text-align: center;
+        border: 1px dashed rgb(81 81 93 / 32%);
+        border-radius: 20px;
+        padding: 35px;
+        max-width: 1130px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 110px;
+    }
+    
+    
+    &-img {
+        display: inline-block;
+        .main-img {
+            max-width: 1030px;
+            overflow: hidden;
+            height: 775px;
+            border-radius: 20px;
+
+            @media #{$xs} {
+                height: 250px;
+            }
+
+            @media #{$sm} {
+                height: 505px;
+            }
+
+            video {
+                width: 100%;
+            }
+    
+        }
+        
+        @media #{$xxxl,$xxl,$xl,$lg} {
+            margin-left: 0;
+            margin-right: 0px;
+            transform: scale(84%);
+        }
+        
+        @media #{$md,$xs} {
+            margin-left: 0;
+            margin-right: 0px;
+            transform: scale(74%);
+        }
+
+        &-1 {
+            width: 27%;
+            filter: drop-shadow(-10.606px 10.606px 35.354px rgba(0, 0, 0, 0.25));
+            position: absolute;
+            top: 90px;
+            left: -160px;
+        }
+
+        &-2 {
+            width: 38%;
+            position: absolute;
+            top: -8%;
+            left: 8%;
+            filter: drop-shadow(-3.5758px 13.5758px 7.2525px rgba(0, 0, 0, 0.25));
+        }
+        
+        &-3 {
+            width: 26%;
+            position: absolute;
+            bottom: -15%;
+            left: 65%;
+            filter: drop-shadow(-13.576px 13.576px 45.253px rgba(0, 0, 0, 0.25));
+            z-index: 1;
+        }
+
+        &-4 {
+            width: 28%;
+            position: absolute;
+            bottom: -19%;
+            left: 76%;
+            filter: drop-shadow(-10.606px 10.606px 35.354px rgba(0, 0, 0, 0.25));
+            z-index: 2;
+        }
+
+        &-5 {
+            width: 27%;
+            position: absolute;
+            top: -8%;
+            right: -16%;
+            filter: drop-shadow(-18.667px 18.667px 62.222px rgba(0, 0, 0, 0.25));
+        }
+
+        &-6 {
+            width: 26%;
+            position: absolute;
+            top: 68%;
+            right: -160px;
+            filter: drop-shadow(-10.606px 10.606px 35.354px rgba(0, 0, 0, 0.25));
+        }
+    }
+}
+
+
+/* 
+    elementor-end
+*/

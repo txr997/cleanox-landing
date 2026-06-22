@@ -1,0 +1,164 @@
+.nm-menu-btn-1 {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 auto;
+    background: transparent;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    grid-template-rows: auto;
+    align-content: center;
+    justify-content: center;
+    gap: 5px;
+    transition: all 0.5s var(--nm-cube-1);
+    border-radius: 5px;
+
+    span {
+        display: inline-block;
+        flex: 0 0 auto;
+        width: 5px;
+        height: 5px;
+        background: var(--nm-clr-pr-1);
+        border-radius: 50%;
+        transition: all .5s var(--nm-cube-1);
+    }
+
+    &:hover {
+        span {
+            &:nth-child(1) { transform: translate(-5px, -5px); }
+            &:nth-child(2) { transform: translate(0px, -5px); }
+            &:nth-child(3) { transform: translate(5px, -5px); }
+            &:nth-child(4) { transform: translate(-5px, 0px); }
+            &:nth-child(6) { transform: translate(5px, 0px); }
+            &:nth-child(7) { transform: translate(-5px, 5px); }
+            &:nth-child(8) { transform: translate(0px, 5px); }
+            &:nth-child(9) { transform: translate(5px, 5px); }
+        }
+    }
+}
+
+.nm-pr-btn-1 {
+    font-family: var(--nm-font-1);
+    font-size: 17px;
+    line-height: 1.3;
+    font-weight: 600;
+    background-color: var(--nm-clr-sd-1);
+    padding: 17px 32px;
+    border-radius: 16px;
+    transition: .5s var(--nm-cube-1);
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--nm-clr-h-1);
+    overflow: hidden;
+
+    .icon {
+        flex: 0 0 auto;
+        width: auto;
+        height: auto;
+        background: transparent;
+        color: inherit;
+        font-size: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 0;
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+
+        i {
+            transition: all .5s var(--nm-cube-1);
+            &:nth-child(1) {
+                position: absolute;
+                transform: translateX(-18px);
+            }
+            &:nth-child(2) {
+                position: relative;
+            }
+        }
+    }
+
+    .text {
+        position: relative;
+        z-index: 1;
+        overflow: hidden;
+        color: inherit;
+        transition: all .5s var(--nm-cube-1);
+
+        &::after {
+            top: 0;
+            left: 0;
+            width: 100%;
+            display: block;
+            transition: all .5s var(--nm-cube-1);
+            position: absolute;
+            content: attr(data-back);
+            transform: translateY(100%);
+        }
+
+        &::before {
+            top: 0;
+            left: 0;
+            display: block;
+            transition: all .5s var(--nm-cube-1);
+            position: relative;
+            content: attr(data-front);
+            transform: translateY(0);
+        }
+    }
+
+    &:hover {
+        color: #fff;
+        background-color: var(--nm-clr-pr-1);
+
+        .icon i {
+            &:nth-child(1) { transform: translateX(0px); }
+            &:nth-child(2) { transform: translateX(18px); }
+        }
+
+        .text {
+            &::after { transform: translateY(0%); }
+            &::before { transform: translateY(-100%); }
+        }
+    }
+
+    &:is(.has-green) {
+        background-color: var(--nm-clr-pr-1);
+        color: #fff;
+
+        &:hover {
+            color: var(--nm-clr-h-1);
+            background-color: var(--nm-clr-sd-1);
+        }
+    }
+}
+
+.nm-pr-2 {
+    font-family: var(--nm-font-1);
+    color: var(--nm-clr-h-1);
+    display: inline-flex;
+    line-height: 1.5;
+    align-items: center;
+    gap: 14px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: all 0.5s var(--nm-cube-1);
+    border: 1px solid rgb(0 166 80 / 32%);
+    border-radius: 16px;
+    padding: 15px 25px;
+
+    .icon {
+        color: var(--nm-clr-pr-1);
+    }
+
+    &:hover {
+        background-color: var(--nm-clr-pr-1);
+        color: #fff;
+        border-color: transparent;
+
+        .icon {
+            color: #fff;
+        }
+    }
+}

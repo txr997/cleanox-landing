@@ -1,0 +1,62 @@
+/* 
+    ecommerce-start
+*/
+.nm-ecommerce {
+    &-area {
+        background: linear-gradient(0deg, rgba(0, 0, 0, 0), #f2f2f2);
+    }
+
+
+    &-wrap {
+        display: grid;
+        grid-template-columns: 1fr 1.3fr;
+        gap: 40px;
+        align-items: center;
+
+        @media #{$md,$xs} {
+            grid-template-columns: 1fr;
+        }
+    }
+
+
+    &-content {
+        max-width: 660px;
+
+        .sec-disc {
+            margin-top: 25px;
+            opacity: 80%;
+        }
+    }
+
+    &-list {
+        display: flex;
+        flex-direction: column;
+        gap: 13px;
+        margin-top: 27px;
+
+        li {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
+            opacity: 1;
+            color: #000;
+            font-weight: 500;
+        }
+    }
+
+
+    &-img {
+        @media #{$over} {
+            margin-left: -70px;
+            margin-bottom: -70px;
+        }
+    }
+    
+}
+
+
+
+
+/* 
+    ecommerce-end
+*/
